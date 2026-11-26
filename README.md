@@ -1,16 +1,17 @@
-## Hi there 👋
+[![Studio Innove](https://studioinnove.com/og.jpg)](https://studioinnove.com)
 
-<!--
-**StudioInnove/StudioInnove** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Studio Innove
 
-Here are some ideas to get you started:
+Websites, web apps and iPhone and Android apps, designed and built. From first idea to launch.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A design and development studio founded by Naseem Bouakkaz, working with founders and businesses worldwide.
+
+**What we build**
+
+- [Custom web apps](https://studioinnove.com/web-app-development): platforms, dashboards, booking systems, internal tools and MVPs
+- [iPhone and Android apps](https://studioinnove.com/mobile-app-development): from first version to App Store and Google Play launch
+- [Websites](https://studioinnove.com/website-design): landing pages, brand sites and online shops
+
+**Work with us:** [book a free 30-minute call](https://cal.com/studioinnove-3fpzme/30min) or email hello@studioinnove.com
+
+[Website](https://studioinnove.com) · [LinkedIn](https://www.linkedin.com/company/studio-innove/) · [X](https://x.com/StudioInnove) · [Dribbble](https://dribbble.com/studio-innove) · [Clutch](https://clutch.co/profile/studio-innove)
